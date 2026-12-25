@@ -1,0 +1,7 @@
+{
+  "scheme": "relay-json-sha256-v1",
+  "sha256": {
+    "accountability-v1.json": "6c38ce8b281527204690217dd57cbef9eb53ef1bed7bf9781cba879de438db3d",
+    "protocol-v1.json": "56083e894e02deaccb8672fd34ae323d906ec05c9dc4da86351520a31a6c9dd1"
+  }
+}

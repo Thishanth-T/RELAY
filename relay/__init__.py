@@ -1,0 +1,1 @@
+"""RELAY continuity drill application."""
